@@ -1,14 +1,6 @@
 #include <string>
 #include <vector>
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void divisor_count() {
     int n = 36;
     int count = 0;
@@ -36,17 +28,14 @@ void collect_triples() {
 }
 
 extern "C" int ivory_willow();
-extern "C" void lunar_ripple();
-extern "C" void clever_hollow();
-extern "C" void silver_summit();
+extern "C" void placid_thicket();
+extern "C" void still_beacon();
 
 int main() {
-    pick_max();
     divisor_count();
     gcd_triple();
     collect_triples();
-    lunar_ripple();
-    clever_hollow();
-    silver_summit();
+    placid_thicket();
+    still_beacon();
     return ivory_willow();
 }
