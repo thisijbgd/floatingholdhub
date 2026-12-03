@@ -10,15 +10,6 @@ void divisor_count() {
     (void)count;
 }
 
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 void collect_triples() {
     std::vector<int> values;
     for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
@@ -28,14 +19,13 @@ void collect_triples() {
 }
 
 extern "C" int ivory_willow();
-extern "C" void placid_thicket();
-extern "C" void still_beacon();
+extern "C" void quiet_compass();
+extern "C" void swift_thicket();
 
 int main() {
     divisor_count();
-    gcd_triple();
     collect_triples();
-    placid_thicket();
-    still_beacon();
+    quiet_compass();
+    swift_thicket();
     return ivory_willow();
 }
